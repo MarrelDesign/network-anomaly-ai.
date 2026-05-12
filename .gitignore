@@ -1,0 +1,4 @@
+env_auditoria/
+__pycache__/
+*.pyc
+hotspot_audit.db
